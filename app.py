@@ -101,7 +101,6 @@ footer {
 </style>
 """, unsafe_allow_html=True)
 
-""", unsafe_allow_html=True)
 
 # Load dataset
 data = load_breast_cancer()
